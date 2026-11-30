@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------
 | Tool Version              : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date                      : Sun Nov 15 19:03:26 2026
-| Host                      : Aidans-PC running 64-bit major release  (build 9200)
+| Date                      : Sun Nov 15 19:24:58 2026
+| Host                      : SlimJim running 64-bit major release  (build 9200)
 | Command                   : report_io -file Top_Wrapper_io_placed.rpt
 | Design                    : Top_Wrapper
 | Device                    : xc7a100t
