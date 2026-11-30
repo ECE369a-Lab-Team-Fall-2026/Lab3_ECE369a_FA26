@@ -4,6 +4,8 @@
 // Engineer: 
 // Sean Maloney 50%
 // Aidan Walker 50%
+//Number of Pipeline Stages: 5
+//Branch decision and resolutions stages both in ID
 ///////////////////////////////////////////////
 
 
