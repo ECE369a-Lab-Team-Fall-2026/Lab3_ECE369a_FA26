@@ -1,5 +1,9 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
+<<<<<<< HEAD
     <Process Command="vivado.bat" Owner="smalo" Host="SLIMJIM" Pid="3648" HostCore="12" HostMemory="016995635200">
+=======
+    <Process Command="vivado.bat" Owner="aidan" Host="AIDAN-LAPTOP" Pid="3588" HostCore="12" HostMemory="012191789056">
+>>>>>>> 8d159dfc1f49505d63988549646bb454c12a1aeb
     </Process>
 </ProcessHandle>

@@ -24,7 +24,11 @@ else
 fi
 export LD_LIBRARY_PATH
 
+<<<<<<< HEAD
 HD_PWD='C:/Users/smalo/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.runs/synth_1'
+=======
+HD_PWD='C:/Users/aidan/OneDrive/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.runs/synth_1'
+>>>>>>> 8d159dfc1f49505d63988549646bb454c12a1aeb
 cd "$HD_PWD"
 
 HD_LOG=runme.log

@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
 <GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1794795570" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/ALU32Bit_tb.dcp">
+=======
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1796073149" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/ALU32Bit_tb.dcp">
+>>>>>>> 8d159dfc1f49505d63988549646bb454c12a1aeb
   <File Type="PA-TCL" Name="Top_Wrapper.tcl"/>
   <File Type="RDS-PROPCONSTRS" Name="Top_Wrapper_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="Top_Wrapper_reports.tcl"/>
@@ -192,13 +196,6 @@
       </FileInfo>
     </File>
     <File Path="$PSRCDIR/sources_1/new/Top_Wrapper.v">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
-    <File Path="$PSRCDIR/sources_1/new/Hazard Detection.v">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>

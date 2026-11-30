@@ -62,7 +62,7 @@ module DataMemory(Address, WriteData, Clk, MemWrite, MemRead, MemSize ,ReadData)
         // ---------- Storage ----------
     // TODO: declare a 2D array of 1024 entries, each 32 bits wide
     // (same idea as the register file array, just deeper)
-   reg [31:0] memory [0:1023];
+   reg [31:0] memory [0:4096];
  
     // Word index and the old contents of that word
     wire [9:0] old = Address[11:2];
