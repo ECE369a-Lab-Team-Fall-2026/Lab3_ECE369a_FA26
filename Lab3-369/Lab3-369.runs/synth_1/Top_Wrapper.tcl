@@ -70,6 +70,8 @@ proc create_report { reportName command } {
   }
 }
 OPTRACE "synth_1" START { ROLLUP_AUTO }
+set_param chipscope.maxJobs 3
+set_param xicom.use_bs_reader 1
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7a100tcsg324-1
 
@@ -114,6 +116,7 @@ read_verilog -library xil_defaultlib {
   C:/Users/aidan/OneDrive/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.srcs/sources_1/new/SevenSegment.v
   C:/Users/aidan/OneDrive/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.srcs/sources_1/new/Two4DigitDisplay.v
   C:/Users/aidan/OneDrive/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.srcs/sources_1/new/Top_Wrapper.v
+  C:/Users/aidan/OneDrive/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.srcs/sources_1/new/Hazard_Detection.v
 }
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being

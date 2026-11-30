@@ -19,7 +19,7 @@
 ////////////////////////////////////////////////////////////////////////////////
 module Top_Wrapper(CLK100MHZ, BTND, CA, CB, CC, CD, CE, CF, CG, DP, AN);
 
-    parameter DIV_VAL  = 50000000;  // ~1 Hz CPU clock; use 5000000 for ~10 Hz
+    parameter DIV_VAL  = 500000;  // ~1 Hz CPU clock; use 5000000 for ~10 Hz
     parameter ALIGN_PC = 1;         // 1 = show PC of the instruction in WB
 
     input        CLK100MHZ;
@@ -49,12 +49,13 @@ module Top_Wrapper(CLK100MHZ, BTND, CA, CB, CC, CD, CE, CF, CG, DP, AN);
     //--------------------------------------------------------------------------
     // Datapath
     //--------------------------------------------------------------------------
-wire [31:0] PC, WD, PC_WB;
-Top cpu (
-    .Clk(ClkSlow), .Reset(Reset),
-    .PC_out(PC), .WriteData_out(WD),
-    .PC_WB_out(PC_WB)          // PC of the instruction in WB (from Top)
-);
+
+    wire [31:0] PC, WD, PC_WB, V0, V1;
+    Top cpu (
+        .Clk(ClkSlow), .Reset(Reset),
+        .PC_out(PC), .WriteData_out(WD), .PC_WB_out(PC_WB),
+        .V0_out(V0), .V1_out(V1)
+    );
 
 // NO DELAY NEXESSARY NOW
  /*   // PC of the instruction currently in WB = PC delayed by 4 CPU cycles
@@ -77,8 +78,11 @@ Top cpu (
     wire [6:0] seg;   // seg[6]=a ... seg[0]=g, active low
     Two4DigitDisplay disp (
         .Clk(CLK100MHZ),
-        .NumberA(WD[15:0]),        // right four digits
-        .NumberB(pc_show[15:0]),   // left four digits
+        .NumberB(PC[15:0]),                  // left: current PC
+        .NumberA({V0[7:0], V1[7:0]}),        // right: X (high byte), Y (low byte)
+        
+        //.NumberA(V1[15:0]),   // right four digits (AN3..AN0): Y = $v1
+        //.NumberB(V0[15:0]),   // left four digits (AN7..AN4): X = $v0
         .out7(seg),
         .en_out(AN)
     );

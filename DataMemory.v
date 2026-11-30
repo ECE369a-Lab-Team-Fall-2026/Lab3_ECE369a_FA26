@@ -65,7 +65,7 @@ module DataMemory(Address, WriteData, Clk, MemWrite, MemRead, MemSize ,ReadData)
    reg [31:0] memory [0:4096];
  
     // Word index and the old contents of that word
-    wire [9:0] old = Address[11:2];
+    wire [9:0] old = Address[13:2];
     
     // ---------- Initialization ----------
    integer i;
