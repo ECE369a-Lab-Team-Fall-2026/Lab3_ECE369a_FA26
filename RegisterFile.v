@@ -48,7 +48,7 @@
 // to allow for data multiplexing and setup time.
 ////////////////////////////////////////////////////////////////////////////////
 
-module RegisterFile(ReadRegister1, ReadRegister2, WriteRegister, WriteData, RegWrite, Clk, ReadData1, ReadData2);
+module RegisterFile(ReadRegister1, ReadRegister2, WriteRegister, WriteData, RegWrite, Clk,ReadData1, ReadData2, V0_out, V1_out);
 
 	/* Please fill in the implementation here... */
 	/*
@@ -68,8 +68,13 @@ module RegisterFile(ReadRegister1, ReadRegister2, WriteRegister, WriteData, RegW
     input         RegWrite;
     input         Clk;
 
+    output [31:0] V0_out, V1_out;
+    assign V0_out = registers[2];   // $v0
+    assign V1_out = registers[3];   // $v1
+
     output reg [31:0] ReadData1;
     output reg [31:0] ReadData2;
+    
     
 	    // ---------- Storage ----------
     // TODO: declare 32 registers, each 32 bits wide

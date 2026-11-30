@@ -27,12 +27,15 @@
 // 
 //////////////////////////////////////////////////////////////////////////////////
 
-module Top(Clk, Reset, PC_out, WriteData_out, PC_WB_out);
+module Top(Clk, Reset, PC_out, WriteData_out, PC_WB_out, V0_out, V1_out);
 
     input         Clk, Reset;
     output [31:0] PC_out;
     output [31:0] WriteData_out;
     output [31:0] PC_WB_out;
+    
+    output [31:0] V0_out;    // $v0 = X (row)
+    output [31:0] V1_out;    // $v1 = Y (column)
     //==========================================================================
     // Wires
     //==========================================================================
@@ -159,7 +162,8 @@ Hazard_Detection hdu (
         .ReadRegister1(rs), .ReadRegister2(rt),
         .WriteRegister(WriteReg_WB), .WriteData(WriteData_WB),
         .RegWrite(RegWrite_WB), .Clk(Clk),
-        .ReadData1(ReadData1_ID), .ReadData2(ReadData2_ID)
+        .ReadData1(ReadData1_ID), .ReadData2(ReadData2_ID),
+        .V0_out(V0_out), .V1_out(V1_out)
     );
  
     SignExtension signext (
