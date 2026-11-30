@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date         : Mon Nov  2 00:35:28 2026
-| Host         : SlimJim running 64-bit major release  (build 9200)
+| Date         : Sun Nov 29 19:01:26 2026
+| Host         : Aidans-PC running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file Top_Wrapper_control_sets_placed.rpt
 | Design       : Top_Wrapper
 | Device       : xc7a100t
@@ -27,7 +27,7 @@ Table of Contents
 |    Minimum number of control sets                        |    21 |
 |    Addition due to synthesis replication                 |     0 |
 |    Addition due to physical synthesis replication        |     0 |
-| Unused register locations in slices containing registers |    21 |
+| Unused register locations in slices containing registers |    20 |
 +----------------------------------------------------------+-------+
 * Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
 ** Run report_qor_suggestions for automated merging and remapping suggestions
@@ -59,8 +59,8 @@ Table of Contents
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | No           | No                    | No                     |              37 |            8 |
-| No           | No                    | Yes                    |              34 |           10 |
-| No           | Yes                   | No                     |             468 |          149 |
+| No           | No                    | Yes                    |              34 |           12 |
+| No           | Yes                   | No                     |             469 |          130 |
 | Yes          | No                    | No                     |               0 |            0 |
 | Yes          | No                    | Yes                    |               0 |            0 |
 | Yes          | Yes                   | No                     |               0 |            0 |
@@ -77,23 +77,23 @@ Table of Contents
 |  CLK100MHZ_IBUF_BUFG |                                    |                          |                6 |             21 |         3.50 |
 |  CLK100MHZ_IBUF_BUFG |                                    | clkdiv/DivCnt[0]_i_1_n_0 |                7 |             26 |         3.71 |
 |  ClkSlow_BUFG        |                                    |                          |                2 |             32 |        16.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/M_out_reg[2]_0          |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[11]_3 |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_2 |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_1 |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/M_out_reg[2]_1          |                          |                8 |             32 |         4.00 |
 |  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_0 |                          |                8 |             32 |         4.00 |
 |  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_4 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_8 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[11]_0 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/M_out_reg[2]_0          |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_3 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[11]_3 |                          |                8 |             32 |         4.00 |
 |  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_6 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_1 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_7 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_2 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_5 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_9 |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_8 |                          |                8 |             32 |         4.00 |
 |  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[11]_1 |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_5 |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_7 |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_9 |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[10]_3 |                          |                8 |             32 |         4.00 |
+|  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[11]_0 |                          |                8 |             32 |         4.00 |
 |  ClkSlow_BUFG        | cpu/ex_mem/ALUResult_out_reg[11]_2 |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        | cpu/ex_mem/M_out_reg[2]_1          |                          |                8 |             32 |         4.00 |
-|  ClkSlow_BUFG        |                                    | cpu/ex_mem/SR[0]         |              151 |            474 |         3.14 |
+|  ClkSlow_BUFG        |                                    | cpu/ex_mem/SR[0]         |              134 |            475 |         3.54 |
 +----------------------+------------------------------------+--------------------------+------------------+----------------+--------------+
 
 

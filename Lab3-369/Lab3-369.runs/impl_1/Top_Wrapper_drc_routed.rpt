@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date         : Mon Nov  2 00:36:00 2026
-| Host         : SlimJim running 64-bit major release  (build 9200)
+| Date         : Sun Nov 29 19:01:52 2026
+| Host         : Aidans-PC running 64-bit major release  (build 9200)
 | Command      : report_drc -file Top_Wrapper_drc_routed.rpt -pb Top_Wrapper_drc_routed.pb -rpx Top_Wrapper_drc_routed.rpx
 | Design       : Top_Wrapper
 | Device       : xc7a100tcsg324-1
