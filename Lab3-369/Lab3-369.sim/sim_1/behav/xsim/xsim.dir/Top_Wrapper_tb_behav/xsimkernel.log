@@ -2,3 +2,6 @@ Running: xsim.dir/Top_Wrapper_tb_behav/xsimk.exe -simmode gui -wdb Top_Wrapper_t
 Design successfully loaded
 Design Loading Memory Usage: 9712 KB (Peak: 9712 KB)
 Design Loading CPU Usage: 31 ms
+Simulation completed
+Simulation Memory Usage: 10616 KB (Peak: 10616 KB)
+Simulation CPU Usage: 46 ms

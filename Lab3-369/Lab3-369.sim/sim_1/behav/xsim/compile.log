@@ -68,4 +68,4 @@ INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/aidan/OneDrive/Documents/G
 INFO: [VRFC 10-311] analyzing module Top_tb
 INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/aidan/OneDrive/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.srcs/sim_1/new/TOPWRAPTB_NEW.v" into library xil_defaultlib
 INFO: [VRFC 10-311] analyzing module Top_tb
-WARNING: [VRFC 10-3609] overwriting previous definition of module 'Top_tb' [C:/Users/aidan/OneDrive/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.srcs/sim_1/new/TOPWRAPTB_NEW.v:11]
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'Top_tb' [C:/Users/aidan/OneDrive/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.srcs/sim_1/new/TOPWRAPTB_NEW.v:15]

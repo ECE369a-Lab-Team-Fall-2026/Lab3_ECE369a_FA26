@@ -1,0 +1,9 @@
+Time resolution is 1 ps
+test 1 PASS: v0=3 v1=2
+test 2 PASS: v0=16 v1=0
+test 3 PASS: v0=12 v1=0
+test 4 PASS: v0=8 v1=3
+test 5 PASS: v0=5 v1=16
+done
+$finish called at time : 18984025 ns : File "C:/Users/aidan/OneDrive/Documents/GitHub/Lab3_ECE369a_FA26/Lab3-369/Lab3-369.srcs/sim_1/new/TOPWRAPTB_NEW.v" Line 44
+INFO: xsimkernel Simulation Memory Usage: 18604 KB (Peak: 18604 KB), Simulation CPU Usage: 27515 ms
