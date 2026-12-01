@@ -70,7 +70,7 @@ module RegisterFile(ReadRegister1, ReadRegister2, WriteRegister, WriteData, RegW
 
     output [31:0] V0_out, V1_out;
     assign V0_out = registers[2];   // $v0
-    assign V1_out = registers[3];   // $v1
+    assign V1_out = registers[22];   //reg[3]= $v1
 
     output reg [31:0] ReadData1;
     output reg [31:0] ReadData2;

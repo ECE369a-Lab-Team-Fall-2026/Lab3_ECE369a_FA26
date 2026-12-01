@@ -22,15 +22,16 @@
 // 
 //////////////////////////////////////////////////////////////////////////////////
 
-module IF_ID(Clk, Reset,Hold, PCplus4_in, Instruction_in, PCplus4_out, Instruction_out);
+module IF_ID(Clk, Reset,Hold,Flush, PCplus4_in, Instruction_in, PCplus4_out, Instruction_out);
  
     input         Clk, Reset;
     input         Hold;
+    input       Flush;
     input  [31:0] PCplus4_in, Instruction_in;
     output reg [31:0] PCplus4_out, Instruction_out;
  
     always @(posedge Clk) begin
-        if (Reset) begin
+        if (Reset || Flush) begin
             PCplus4_out     <= 32'b0;
             Instruction_out <= 32'b0;   // all zeros = sll $0,$0,0 = nop
         end 

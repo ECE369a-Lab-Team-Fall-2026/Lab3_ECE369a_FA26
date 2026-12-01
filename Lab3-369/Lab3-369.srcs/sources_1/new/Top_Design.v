@@ -130,8 +130,11 @@ wire [31:0] BranchTarget_ID;
  
     InstructionMemory imem (.Address(PC), .Instruction(Instr_IF));
  
+ 
+ wire Flush = (PCSrc != 2'b00) && !Stall;
+ 
     IF_ID if_id (
-        .Clk(Clk), .Reset(Reset), .Hold(IFID_Write),
+        .Clk(Clk), .Reset(Reset), .Hold(IFID_Write), .Flush(Flush),
         .PCplus4_in(PCplus4_IF),   .Instruction_in(Instr_IF),
         .PCplus4_out(PCplus4_ID),  .Instruction_out(Instr_ID)
     );
@@ -233,7 +236,7 @@ BranchingTarget branch_target (
 
  
     // jal writes PC+8 (one delay-slot instruction follows the jump)
-    assign Link_EX = PCplus4_EX + 32'd4;
+   assign Link_EX = PCplus4_EX;     // flush removes the delay slot, so link to PC+4
  
     EX_MEM #(.WB_W(3), .M_W(4)) ex_mem (
         .Clk(Clk), .Reset(Reset),
