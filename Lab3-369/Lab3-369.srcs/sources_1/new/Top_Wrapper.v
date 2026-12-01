@@ -19,7 +19,7 @@
 ////////////////////////////////////////////////////////////////////////////////
 module Top_Wrapper(CLK100MHZ, BTND, CA, CB, CC, CD, CE, CF, CG, DP, AN);
 
-    parameter DIV_VAL  = 10000;  // ~1 Hz CPU clock; use 5000000 for ~10 Hz
+    parameter DIV_VAL  = 5000;  // ~1 Hz CPU clock; use 5000000 for ~10 Hz
     parameter ALIGN_PC = 1;         // 1 = show PC of the instruction in WB
 
     input        CLK100MHZ;

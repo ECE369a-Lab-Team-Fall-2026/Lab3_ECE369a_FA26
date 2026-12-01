@@ -65,13 +65,13 @@ module DataMemory(Address, WriteData, Clk, MemWrite, MemRead, MemSize ,ReadData)
    reg [31:0] memory [0:4096];
  
     // Word index and the old contents of that word
-    wire [9:0] old = Address[13:2];
+    wire [11:0] old = Address[13:2];
     
     // ---------- Initialization ----------
    integer i;
     initial begin
         // Zero-fill first
-        for (i = 0; i < 1024; i = i + 1)
+        for (i = 0; i < 4097; i = i + 1)
             memory[i] = 32'h00000000;
         // Then load the program's data (overwrites the zeros it covers)
         $readmemh("data_memory.mem", memory);

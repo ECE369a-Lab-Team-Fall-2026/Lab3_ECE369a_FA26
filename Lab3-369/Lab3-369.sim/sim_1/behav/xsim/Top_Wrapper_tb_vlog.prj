@@ -33,6 +33,7 @@ verilog xil_defaultlib  \
 "../../../../../Mux32Bit2To1_tb.v" \
 "../../../../../DataMemory_tb.v" \
 "../../../../Lab3-369.srcs/sim_1/new/Top_Desing_tb.v" \
+"../../../../Lab3-369.srcs/sim_1/new/TOPWRAPTB_NEW.v" \
 
 # compile glbl module
 verilog xil_defaultlib "glbl.v"
