@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
-| Date             : Tue Dec  1 08:32:14 2026
+| Date             : Tue Dec  1 09:02:11 2026
 | Host             : Aidan-Laptop running 64-bit major release  (build 9200)
 | Command          : report_power -file Top_Wrapper_power_routed.rpt -pb Top_Wrapper_power_summary_routed.pb -rpx Top_Wrapper_power_routed.rpx
 | Design           : Top_Wrapper
@@ -54,14 +54,14 @@ Table of Contents
 +--------------------------+-----------+----------+-----------+-----------------+
 | Clocks                   |    <0.001 |        3 |       --- |             --- |
 | Slice Logic              |    <0.001 |     4422 |       --- |             --- |
-|   LUT as Logic           |    <0.001 |     1449 |     63400 |            2.29 |
+|   LUT as Logic           |    <0.001 |     1452 |     63400 |            2.29 |
 |   CARRY4                 |    <0.001 |       55 |     15850 |            0.35 |
 |   Register               |    <0.001 |     1561 |    126800 |            1.23 |
 |   BUFG                   |     0.000 |        1 |        32 |            3.13 |
 |   Others                 |     0.000 |       18 |       --- |             --- |
 |   F7/F8 Muxes            |     0.000 |      676 |     63400 |            1.07 |
 |   LUT as Distributed RAM |     0.000 |      512 |     19000 |            2.69 |
-| Signals                  |    <0.001 |     2884 |       --- |             --- |
+| Signals                  |    <0.001 |     2881 |       --- |             --- |
 | DSPs                     |     0.000 |        3 |       240 |            1.25 |
 | I/O                      |     0.004 |       18 |       210 |            8.57 |
 | Static Power             |     0.097 |          |           |                 |

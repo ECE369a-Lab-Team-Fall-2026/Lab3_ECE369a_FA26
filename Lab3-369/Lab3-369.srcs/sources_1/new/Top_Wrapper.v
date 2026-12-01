@@ -78,8 +78,8 @@ module Top_Wrapper(CLK100MHZ, BTND, CA, CB, CC, CD, CE, CF, CG, DP, AN);
     wire [6:0] seg;   // seg[6]=a ... seg[0]=g, active low
     Two4DigitDisplay disp (
         .Clk(CLK100MHZ),
-        .NumberB(PC[15:0]),                  // left: current PC
-        .NumberA({V0[7:0], V1[7:0]}),        // right: X (high byte), Y (low byte)
+        .NumberB({V0[15:0]}),                  
+        .NumberA({V1[15:0]}),        // right: X (high byte), Y (low byte)
         
         //.NumberA(V1[15:0]),   // right four digits (AN3..AN0): Y = $v1
         //.NumberB(V0[15:0]),   // left four digits (AN7..AN4): X = $v0
