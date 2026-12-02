@@ -30,17 +30,17 @@ module Top_Wrapper(CLK100MHZ, BTND, CA, CB, CC, CD, CE, CF, CG, DP, AN);
     //--------------------------------------------------------------------------
     // Slow CPU clock
     //--------------------------------------------------------------------------
-    wire ClkSlow;
+    /*wire ClkSlow;
     ClkDiv #(.DivVal(DIV_VAL)) clkdiv (
         .Clk(CLK100MHZ), .Rst(BTND), .ClkOut(ClkSlow)
-    );
+    );*/
 
     //--------------------------------------------------------------------------
     // Reset stretcher: set instantly by the button (also at power-up), released
     // two slow-clock edges after the button is let go.
     //--------------------------------------------------------------------------
     reg [1:0] rst_sr = 2'b11;
-    always @(posedge ClkSlow or posedge BTND) begin
+    always @(posedge CLK100MHZ or posedge BTND) begin
         if (BTND) rst_sr <= 2'b11;
         else      rst_sr <= {rst_sr[0], 1'b0};
     end
@@ -52,7 +52,7 @@ module Top_Wrapper(CLK100MHZ, BTND, CA, CB, CC, CD, CE, CF, CG, DP, AN);
 
     wire [31:0] PC, WD, PC_WB, V0, V1;
     Top cpu (
-        .Clk(ClkSlow), .Reset(Reset),
+        .Clk(CLK100MHZ), .Reset(Reset),
         .PC_out(PC), .WriteData_out(WD), .PC_WB_out(PC_WB),
         .V0_out(V0), .V1_out(V1)
     );
