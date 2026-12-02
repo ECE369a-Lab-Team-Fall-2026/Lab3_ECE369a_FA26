@@ -62,16 +62,16 @@ module DataMemory(Address, WriteData, Clk, MemWrite, MemRead, MemSize ,ReadData)
         // ---------- Storage ----------
     // TODO: declare a 2D array of 1024 entries, each 32 bits wide
     // (same idea as the register file array, just deeper)
-   reg [31:0] memory [0:4096];
+   reg [31:0] memory [0:8191];
  
     // Word index and the old contents of that word
-    wire [11:0] old = Address[13:2];
+    wire [12:0] old = Address[14:2];
     
     // ---------- Initialization ----------
    integer i;
     initial begin
         // Zero-fill first
-        for (i = 0; i < 4097; i = i + 1)
+        for (i = 0; i < 8192; i = i + 1)
             memory[i] = 32'h00000000;
         // Then load the program's data (overwrites the zeros it covers)
         $readmemh("data_memory.mem", memory);
